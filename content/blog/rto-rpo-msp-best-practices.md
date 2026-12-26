@@ -77,7 +77,7 @@ Consider local backup appliances for clients with aggressive RTO requirements. O
 
 Implement backup deduplication and compression to optimize storage efficiency and transfer speeds. Smaller backup sizes mean faster transfers during both backup and restore operations, improving both RPO frequency possibilities and RTO achievement.
 
-Monitor your backup infrastructure performance continuously. Storage performance degradation, network congestion, or capacity constraints can gradually impact RTO capabilities across your entire client base. Check out [pricing](/pricing) options for monitoring solutions that scale with your operation.
+Monitor your backup infrastructure performance continuously. Storage performance degradation, network congestion, or capacity constraints can gradually impact RTO capabilities across your entire client base.
 
 ## Scaling RTO RPO Management as Your MSP Grows
 

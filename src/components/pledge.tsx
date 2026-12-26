@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import Section from './ui/section';
 
 const commitments = [
-  'Transparent pricing. Always published. Always monthly.',
   '90 days notice before any pricing change.',
   'No forced annual contracts. Ever.',
   'If we sunset: 12 months notice + migration help.',

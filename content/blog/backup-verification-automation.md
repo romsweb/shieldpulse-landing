@@ -119,7 +119,7 @@ Beyond detection, advanced automation can implement self-healing responses to co
 
 For clients in regulated industries, automated backup verification can generate compliance reports demonstrating backup frequency, retention adherence, and recovery capability testing. This automation is particularly valuable for healthcare MSPs managing HIPAA requirements or financial services clients with strict data protection mandates.
 
-Effective backup verification automation transforms MSP operations from reactive firefighting to proactive risk management. The investment in proper automation pays dividends through improved client satisfaction, reduced emergency response costs, and the operational scalability needed for business growth. Check out our [pricing](/pricing) to see how automation tools can fit your operational budget and growth plans.
+Effective backup verification automation transforms MSP operations from reactive firefighting to proactive risk management. The investment in proper automation pays dividends through improved client satisfaction, reduced emergency response costs, and the operational scalability needed for business growth.
 
 ## FAQ
 

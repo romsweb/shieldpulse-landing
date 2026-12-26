@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, animate } from 'framer-motion';
-import { betaHref } from '@/lib/beta';
 
 function AnimatedCounter() {
   const count = useMotionValue(247);
@@ -27,15 +26,6 @@ function AnimatedCounter() {
 
   return <span>{display}</span>;
 }
-
-const getHrefWithUtm = (baseHref: string) => {
-  if (typeof window === 'undefined') return baseHref;
-  const currentParams = new URLSearchParams(window.location.search);
-  const utmEntries = Array.from(currentParams.entries()).filter(([k]) => k.startsWith('utm_'));
-  if (utmEntries.length === 0) return baseHref;
-  const sep = baseHref.includes('?') ? '&' : '?';
-  return baseHref + sep + new URLSearchParams(utmEntries).toString();
-};
 
 export default function Hero() {
   return (
@@ -91,21 +81,10 @@ export default function Hero() {
             transition={{ delay: 0.9, duration: 0.6 }}
           >
             <a
-              href={getHrefWithUtm(betaHref('https://app.shieldpulse.io'))}
-              onClick={() => {
-                if (typeof window !== 'undefined' && (window as any).fbq) {
-                  (window as any).fbq('track', 'Lead', { content_name: 'Trial' });
-                }
-              }}
-              className="inline-flex items-center gap-2 bg-accent-green text-bg-primary font-semibold px-6 py-3 rounded-lg glow-green hover:brightness-110 transition-all text-base"
-            >
-              Start 21-day trial &mdash; no credit card
-            </a>
-            <a
-              href="#pricing"
+              href="#features"
               className="inline-flex items-center gap-2 border border-border text-text-secondary hover:text-text-primary px-6 py-3 rounded-lg transition-colors text-base"
             >
-              See Pricing &rarr;
+              See how it works &rarr;
             </a>
           </motion.div>
 
@@ -115,7 +94,7 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 1.1, duration: 0.6 }}
           >
-            Built by an MSP who still runs one. No private equity behind us.
+            New registrations are closed. Existing users can still log in.
           </motion.p>
         </div>
 

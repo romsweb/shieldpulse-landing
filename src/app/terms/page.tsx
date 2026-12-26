@@ -161,6 +161,10 @@ export default function TermsPage() {
             <h2 className="font-mono text-xl font-semibold text-text-primary mb-4">
               5. Free Trial
             </h2>
+            <p className="mb-4">
+              New registrations have been closed since December 26, 2026. The terms below apply only to
+              accounts created before that date.
+            </p>
             <p>
               Sentinel offers a{' '}
               <span className="text-text-primary font-medium">21-day free trial</span> starting

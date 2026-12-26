@@ -155,7 +155,7 @@ A: In a well-maintained environment, expect 5-15 genuine backup failures per wee
 
 **Q: What's the ROI of investing in specialized backup monitoring versus using free native tools?**
 
-A: Most MSPs see positive ROI within 2-3 months through prevented SLA violations and reduced technician time spent on manual checks. A single prevented client churn typically covers annual monitoring costs. Check our [pricing](/pricing) to calculate specific ROI for your environment.
+A: Most MSPs see positive ROI within 2-3 months through prevented SLA violations and reduced technician time spent on manual checks. A single prevented client churn typically covers annual monitoring costs.
 
 **Q: Can backup monitoring tools integrate with existing MSP business processes like billing and client reporting?**
 

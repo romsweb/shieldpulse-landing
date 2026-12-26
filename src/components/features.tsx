@@ -70,18 +70,6 @@ export default function Features() {
             </motion.div>
           ))}
         </motion.div>
-
-        <motion.p
-          className="text-center text-sm text-text-muted font-mono"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.3 }}
-        >
-          All features included on every plan.
-          <br />
-          You scale by machines, not by capability.
-        </motion.p>
       </div>
     </Section>
   );

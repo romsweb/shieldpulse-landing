@@ -6,7 +6,6 @@ import Features from '@/components/features';
 import SocialProof from '@/components/social-proof';
 import AiTriage from '@/components/ai-triage';
 import Comparison from '@/components/comparison';
-import Pricing from '@/components/pricing';
 import Pledge from '@/components/pledge';
 import Faq from '@/components/faq';
 import FinalCta from '@/components/final-cta';
@@ -23,7 +22,6 @@ export default function Home() {
       <SocialProof />
       <AiTriage />
       <Comparison />
-      <Pricing />
       <Pledge />
       <Faq />
       <FinalCta />

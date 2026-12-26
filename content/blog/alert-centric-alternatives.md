@@ -103,7 +103,7 @@ When evaluating Alert Centric alternatives, look beyond the obvious monthly per-
 
 **Operational Efficiency**: If the new platform reduces false positives or provides better troubleshooting information, quantify the time savings for your technical staff.
 
-Most MSPs find that purpose-built backup monitoring solutions like [ShieldPulse](https://shieldpulse.io) provide better ROI than traditional RMM extensions once they factor in reduced incident response time and improved client satisfaction. The platform offers a 21-day trial without requiring credit card details, allowing you to test real-world performance with your Acronis environment before committing to the investment.
+Most MSPs find that purpose-built backup monitoring solutions like [ShieldPulse](https://shieldpulse.io) provide better ROI than traditional RMM extensions once they factor in reduced incident response time and improved client satisfaction.
 
 ## FAQ
 

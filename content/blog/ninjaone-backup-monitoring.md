@@ -91,7 +91,7 @@ Document your backup monitoring procedures thoroughly. Include escalation paths,
 
 Regularly review and refine your monitoring approaches based on actual incident patterns. Track which types of backup failures occur most frequently, how long resolution typically takes, and which monitoring rules generate the most false positives. Use this data to continuously improve your monitoring efficiency and accuracy.
 
-Effective backup monitoring transforms from a reactive necessity into a competitive advantage that demonstrates your MSP's commitment to proactive protection management. Check out our [pricing](/pricing) to see how specialized backup monitoring tools can enhance your existing NinjaOne infrastructure with focused protection intelligence.
+Effective backup monitoring transforms from a reactive necessity into a competitive advantage that demonstrates your MSP's commitment to proactive protection management.
 
 ## FAQ
 

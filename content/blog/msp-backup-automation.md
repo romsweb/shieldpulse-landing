@@ -121,7 +121,7 @@ False positives are inevitable during initial setup, but quality automation plat
 
 **Can backup automation work with existing PSA and RMM integrations?**
 
-Yes, modern backup automation platforms integrate with popular PSA systems like ConnectWise and Autotask, as well as RMM tools like Datto RMM and Kaseya. These integrations ensure backup alerts create proper tickets and correlate with other infrastructure monitoring data. Check our [pricing](/pricing) page for details about specific integration capabilities.
+Yes, modern backup automation platforms integrate with popular PSA systems like ConnectWise and Autotask, as well as RMM tools like Datto RMM and Kaseya. These integrations ensure backup alerts create proper tickets and correlate with other infrastructure monitoring data.
 
 <script type="application/ld+json">
 {

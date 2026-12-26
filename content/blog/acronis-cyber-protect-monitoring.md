@@ -122,7 +122,7 @@ Based on hundreds of MSP deployments, here are the mistakes to avoid:
 
 **Integration Shortcuts**: Skipping PSA and RMM integration seems efficient initially but creates operational silos that reduce response effectiveness.
 
-For MSPs serious about operational efficiency, comprehensive monitoring platforms like [ShieldPulse](https://shieldpulse.io) eliminate these common pitfalls while providing the multi-tenant visibility that Acronis environments require. The [pricing](/pricing) reflects the operational savings from reduced manual monitoring overhead.
+For MSPs serious about operational efficiency, comprehensive monitoring platforms like [ShieldPulse](https://shieldpulse.io) eliminate these common pitfalls while providing the multi-tenant visibility that Acronis environments require.
 
 ## FAQ
 

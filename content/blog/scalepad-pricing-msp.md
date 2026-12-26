@@ -90,7 +90,7 @@ ScalePad pricing for MSPs isn't inherently unreasonable, but it's often misunder
 
 For MSPs focused specifically on backup and data protection monitoring, specialized solutions often provide better value than general-purpose platforms. Tools designed specifically for backup monitoring typically offer superior detection capabilities for backup failures, more detailed compliance reporting, and simpler pricing models that scale with your business.
 
-You can explore purpose-built alternatives and compare [pricing](/pricing) options that might better align with your operational needs and budget constraints.
+You can explore purpose-built alternatives and compare pricing options that might better align with your operational needs and budget constraints.
 
 ## FAQ
 

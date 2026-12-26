@@ -85,7 +85,7 @@ Backup Radar is the better choice if backup monitoring is your primary concern, 
 
 Consider your operational maturity as well. Established MSPs with defined processes might prefer CheckCentral's granular control options. Growing MSPs looking to streamline operations often benefit more from Backup Radar's intelligent automation.
 
-For MSPs serious about backup monitoring but wanting to explore alternatives to both platforms, [ShieldPulse](https://shieldpulse.io) offers a modern approach that combines specialized backup intelligence with broader infrastructure monitoring capabilities. With a 21-day free trial and [pricing](/pricing) starting at $49 per month, it's worth evaluating alongside your CheckCentral vs Backup Radar analysis.
+For MSPs serious about backup monitoring but wanting to explore alternatives to both platforms, [ShieldPulse](https://shieldpulse.io) offers a modern approach that combines specialized backup intelligence with broader infrastructure monitoring capabilities.
 
 ## FAQ
 

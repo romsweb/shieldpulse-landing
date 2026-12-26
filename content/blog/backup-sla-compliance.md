@@ -213,7 +213,7 @@ Managing backup SLA compliance across hundreds of client machines demands more t
 
 Success starts with clear SLA definitions, continues with comprehensive monitoring, and scales through intelligent automation. But perhaps most importantly, it requires daily operational visibility that transforms reactive firefighting into proactive client protection.
 
-For MSPs seeking to eliminate backup compliance gaps, [ShieldPulse](https://shieldpulse.io) provides the unified monitoring and automated reporting needed to maintain perfect SLA compliance across any scale of deployment. With detailed [pricing options](/pricing) starting at $49/month, the platform pays for itself by preventing just one SLA violation.
+For MSPs seeking to eliminate backup compliance gaps, [ShieldPulse](https://shieldpulse.io) provides the unified monitoring and automated reporting needed to maintain perfect SLA compliance across any scale of deployment.
 
 ## FAQ
 

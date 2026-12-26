@@ -81,7 +81,7 @@ Alert Centric is a capable monitoring platform that delivers on its core promise
 
 However, as a specialized backup monitoring solution for MSP environments, Alert Centric feels like using a Swiss Army knife when you need a surgeon's scalpel. The platform lacks the backup-specific intelligence and MSP workflow optimization that drives real operational efficiency in data protection scenarios.
 
-For comprehensive infrastructure monitoring with backup as one component, Alert Centric merits consideration. But if your primary need is transforming backup monitoring from reactive fire-fighting to proactive client protection, purpose-built solutions like [ShieldPulse](/pricing) deliver better alignment with actual MSP operational requirements.
+For comprehensive infrastructure monitoring with backup as one component, Alert Centric merits consideration. But if your primary need is transforming backup monitoring from reactive fire-fighting to proactive client protection, purpose-built solutions like [ShieldPulse](https://shieldpulse.io) deliver better alignment with actual MSP operational requirements.
 
 The platform isn't bad—it's just not specialized enough for the nuanced backup monitoring challenges that define modern MSP success.
 

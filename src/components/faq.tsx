@@ -36,14 +36,9 @@ const faqs = [
       'A full REST API is on our roadmap and actively in development. It will expose everything the dashboard does: device status, alert history, triage results, and configuration. Early access will be available to Pro and Business customers.',
   },
   {
-    question: 'Is there a free trial?',
+    question: 'Can I create an account?',
     answer:
-      'Yes \u2014 21 days, full access, no credit card required. After the trial, pick any paid plan or your account pauses. Your data is preserved.',
-  },
-  {
-    question: 'What about vendors you don\u2019t support yet?',
-    answer:
-      'If you\u2019re using a vendor we don\u2019t support yet, start a trial with Acronis and let us know what else you need. We prioritize connector development based on customer demand. The architecture is designed to add new vendors quickly.',
+      'No. New registrations are closed and there is no free trial at this time. Existing users can still log in.',
   },
 ];
 
