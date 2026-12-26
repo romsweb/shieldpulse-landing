@@ -133,7 +133,7 @@ Choose your Datto SIRIS alternative based on your MSP's specific profile:
 
 **If you want to maintain appliance-based deployments** while gaining more vendor choice, Axcient x360 offers familiar deployment models with competitive pricing.
 
-Whatever alternative you choose, ensure you have proper monitoring and alerting in place. The best backup solution is worthless if failures go undetected. Consider platforms like [ShieldPulse](/pricing) that provide intelligent backup monitoring across multiple vendors and environments.
+Whatever alternative you choose, ensure you have proper monitoring and alerting in place. The best backup solution is worthless if failures go undetected. Consider platforms like [ShieldPulse](https://shieldpulse.io) that provide intelligent backup monitoring across multiple vendors and environments.
 
 The backup and disaster recovery landscape continues evolving. By 2026, successful MSPs will be those who chose solutions that adapt to changing client needs while maintaining operational excellence. The move away from Datto SIRIS alternatives might feel disruptive, but it's also an opportunity to build a more resilient and profitable service offering.
 

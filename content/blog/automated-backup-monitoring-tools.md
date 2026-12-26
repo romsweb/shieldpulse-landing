@@ -109,8 +109,6 @@ Document your monitoring procedures and escalation paths. Automation is only as 
 
 The goal isn't to eliminate human judgment from backup monitoring—it's to ensure human attention focuses on decisions that actually matter. With the right automated backup monitoring tools, your team can shift from reactive firefighting to proactive service delivery.
 
-Check out [pricing](/pricing) options that scale with your client base, starting with a 21-day trial to validate the operational impact before committing to a monitoring platform.
-
 ## FAQ
 
 **How much can automated backup monitoring reduce operational overhead?**

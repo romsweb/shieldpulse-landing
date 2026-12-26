@@ -95,7 +95,7 @@ Regardless of which platform you choose, both MSP360 and Acronis present the sam
 
 [ShieldPulse](https://shieldpulse.io) addresses this operational gap by providing centralized monitoring and alerting specifically designed for MSP backup operations. Rather than checking individual tenant dashboards or parsing through hundreds of backup reports, ShieldPulse aggregates backup status across your entire client base and surfaces only actionable issues that require immediate attention.
 
-With automated SLA tracking and intelligent false positive filtering, your team can focus on resolving actual problems instead of triaging routine notifications. [Pricing](/pricing) starts at $49/month for the Pro plan, with a 21-day trial available to evaluate how centralized backup monitoring impacts your daily operations.
+With automated SLA tracking and intelligent false positive filtering, your team can focus on resolving actual problems instead of triaging routine notifications.
 
 ## FAQ
 

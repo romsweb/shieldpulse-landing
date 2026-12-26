@@ -3,7 +3,6 @@ const columns = [
     title: 'Product',
     links: [
       { label: 'Features', href: '#features' },
-      { label: 'Pricing', href: '#pricing' },
       { label: 'Status', href: 'https://status.shieldpulse.io' },
       { label: 'Changelog', href: '#' },
     ],

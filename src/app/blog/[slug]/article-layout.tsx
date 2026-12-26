@@ -4,7 +4,6 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import type { BlogPost } from '@/lib/blog';
-import { betaHref } from '@/lib/beta';
 
 interface TocItem {
   id: string;
@@ -174,17 +173,12 @@ export default function ArticleLayout({
         <div className="max-w-3xl mx-auto">
           <div className="rounded-xl border border-accent-green/30 bg-bg-surface p-8 text-center">
             <h3 className="font-mono text-xl font-bold text-text-primary mb-2">
-              Ready to eliminate alert fatigue?
+              About Sentinel
             </h3>
-            <p className="text-text-secondary mb-6 max-w-lg mx-auto">
-              Try Sentinel free for 21 days. Full access, no credit card required.
+            <p className="text-text-secondary max-w-lg mx-auto">
+              New registrations are closed. Any ShieldPulse price, plan or trial
+              quoted in this article no longer applies.
             </p>
-            <a
-              href={betaHref('https://app.shieldpulse.io')}
-              className="inline-block font-medium bg-accent-green text-bg-primary px-6 py-3 rounded-lg glow-green hover:brightness-110 transition-all"
-            >
-              Start 21-day trial &rarr;
-            </a>
           </div>
         </div>
       </section>

@@ -135,7 +135,7 @@ Begin with a pilot implementation covering your most critical clients, then expa
 
 Tools like [ShieldPulse](https://shieldpulse.io) can significantly accelerate this transformation by providing the centralized visibility and automated reporting capabilities that form the foundation of efficient MSP operations. Rather than building custom integrations or continuing with manual processes, purpose-built solutions let you focus on optimizing service delivery instead of managing monitoring infrastructure.
 
-Consider your [pricing](/pricing) model when evaluating efficiency improvements. The cost of operational tools should be measured against the time savings, reduced risk, and improved client satisfaction they deliver.
+Consider your pricing model when evaluating efficiency improvements. The cost of operational tools should be measured against the time savings, reduced risk, and improved client satisfaction they deliver.
 
 ## FAQ
 

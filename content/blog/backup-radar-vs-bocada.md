@@ -112,7 +112,7 @@ While evaluating Backup Radar vs Bocada, many MSPs discover that both solutions 
 
 [ShieldPulse](https://shieldpulse.io) represents this new generation of MSP-native tools, designed specifically for service providers managing Acronis Cyber Protect environments. Rather than adapting enterprise solutions or simplifying complex platforms, ShieldPulse builds from the ground up around MSP operational requirements.
 
-The platform addresses core MSP pain points through intelligent false positive filtering, automated morning reports, and seamless multi-tenant management. For MSPs frustrated with existing solutions, ShieldPulse offers a [21-day trial](/pricing) without requiring credit card information.
+The platform addresses core MSP pain points through intelligent false positive filtering, automated morning reports, and seamless multi-tenant management.
 
 ## Making the Right Choice for Your MSP
 

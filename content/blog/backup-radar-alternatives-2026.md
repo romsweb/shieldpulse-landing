@@ -52,7 +52,7 @@ I evaluated three serious Backup Radar alternatives, each with a different philo
 | **High-Tier** | $649/mo (1,000 devices) | $1.50/device (Ultimate) | Bulk discounts at 1,000+ | $299/mo |
 | **Activation Fee** | $495 | $0 | $0 | $0 |
 | **Minimum Commitment** | 12 months | None | None | None |
-| **Free Trial** | No | 30 days | Yes | 21 days (no credit card) |
+| **Free Trial** | No | 30 days | Yes | Closed to new users |
 
 Let's do the math for a 250-device MSP:
 
@@ -173,7 +173,7 @@ Full disclosure: we built [Sentinel](https://shieldpulse.io). I'm not going to p
 
 **Morning Digest.** One email, every morning, with only the actions you need to take. Not 200 "success" confirmations. Not 50 "FYI" notices. Just: "3 things need your attention today. Here they are."
 
-**No activation fee. No commitment. 21-day trial.** Start with a free trial — no credit card required. Upgrade when you're ready. Cancel when you want. We believe the product should earn your money every month.
+**Registrations are closed.** Sentinel does not accept new users at this time. The prices below are the ones published before that.
 
 **Pricing that respects MSP margins:**
 
@@ -237,7 +237,7 @@ Choosing a Backup Radar alternative isn't about finding "the best" tool. It's ab
 | **Morning Digest** | ❌ | Scheduled reports | ❌ | ✅ |
 | **PSA Direct** | ✅ 7 PSAs | Pro+ | ✅ 25+ | 🔜 Coming |
 | **API Connections** | ✅ + email | ✅ | Email only | ✅ API |
-| **Free Trial** | ❌ | ✅ (limited) | ❌ | 21 days (no credit card) |
+| **Free Trial** | ❌ | ✅ (limited) | ❌ | Closed to new users |
 | **Activation Fee** | $495 | $0 | $0 | $0 |
 | **Contract** | 12 months | Monthly | Monthly | Monthly |
 | **Anomaly Detection** | ❌ | Ultimate only | ❌ | ✅ |
@@ -258,7 +258,7 @@ Yes, but only on Pro ($1/device) and above. Mixed Backup Analysis is available o
 
 ### What's the cheapest Backup Radar alternative?
 
-CheckCentral at $0.50/check is the cheapest paid option. [Sentinel](https://shieldpulse.io) offers a 21-day free trial with full access (no credit card) — the lowest barrier to entry. Bocada also offers a free tier with unlimited devices for a single organization. The "cheapest" depends on your device count and feature requirements.
+CheckCentral at $0.50/check is the cheapest paid option. Bocada also offers a free tier with unlimited devices for a single organization. The "cheapest" depends on your device count and feature requirements.
 
 ### Should I switch from Backup Radar to Sentinel?
 
@@ -274,6 +274,4 @@ Backup Radar built the category. They deserve credit for that. But the category 
 
 We built [Sentinel](https://shieldpulse.io) because we were tired of wading through false positive floods at 6 AM. We're not the most complete solution yet — we're honest about that. But we believe AI Triage should be available to every MSP, not just the ones who can afford enterprise pricing.
 
-Try the [21-day free trial](https://shieldpulse.io). See if smarter alerts change your mornings.
-
-*Have questions? Want to see Sentinel in action? [Book a demo](https://shieldpulse.io) or drop us a line — we're MSPs too, and we speak your language.*
+*Have questions? Drop us a line — we're MSPs too, and we speak your language.*

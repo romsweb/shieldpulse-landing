@@ -2,23 +2,12 @@
 
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { betaHref } from '@/lib/beta';
 
 const links = [
   { href: '#features', label: 'Features' },
-  { href: '#pricing', label: 'Pricing' },
   { href: '#faq', label: 'FAQ' },
   { href: '/blog', label: 'Blog' },
 ];
-
-const getHrefWithUtm = (baseHref: string) => {
-  if (typeof window === 'undefined') return baseHref;
-  const currentParams = new URLSearchParams(window.location.search);
-  const utmEntries = Array.from(currentParams.entries()).filter(([k]) => k.startsWith('utm_'));
-  if (utmEntries.length === 0) return baseHref;
-  const sep = baseHref.includes('?') ? '&' : '?';
-  return baseHref + sep + new URLSearchParams(utmEntries).toString();
-};
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -60,21 +49,10 @@ export default function Nav() {
         {/* Desktop CTAs */}
         <div className="hidden md:flex items-center gap-4">
           <a
-            href={betaHref('https://app.shieldpulse.io')}
+            href="https://app.shieldpulse.io"
             className="text-sm text-text-secondary hover:text-text-primary transition-colors"
           >
             Login
-          </a>
-          <a
-            href={getHrefWithUtm(betaHref('https://app.shieldpulse.io'))}
-            onClick={() => {
-              if (typeof window !== 'undefined' && (window as any).fbq) {
-                (window as any).fbq('track', 'Lead', { content_name: 'Trial' });
-              }
-            }}
-            className="text-sm font-medium bg-accent-green text-bg-primary px-4 py-2 rounded-lg glow-green hover:brightness-110 transition-all"
-          >
-            Start 21-day trial &rarr;
           </a>
         </div>
 
@@ -123,20 +101,8 @@ export default function Nav() {
                 </a>
               ))}
               <hr className="border-border" />
-              <a href={betaHref('https://app.shieldpulse.io')} className="text-text-secondary hover:text-text-primary transition-colors">
+              <a href="https://app.shieldpulse.io" className="text-text-secondary hover:text-text-primary transition-colors">
                 Login
-              </a>
-              <a
-                href={getHrefWithUtm(betaHref('https://app.shieldpulse.io'))}
-                onClick={() => {
-                  if (typeof window !== 'undefined' && (window as any).fbq) {
-                    (window as any).fbq('track', 'Lead', { content_name: 'Trial' });
-                  }
-                  setMobileOpen(false);
-                }}
-                className="text-center font-medium bg-accent-green text-bg-primary px-4 py-2 rounded-lg glow-green"
-              >
-                Start 21-day trial &rarr;
               </a>
             </div>
           </motion.div>

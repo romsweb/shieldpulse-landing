@@ -114,7 +114,7 @@ Advanced monitoring platforms are also integrating with broader IT service manag
 
 For MSPs serious about scaling their backup operations, investing in proper backup monitoring tools isn't optional—it's essential for competitive positioning and operational sustainability. The question isn't whether to implement automated monitoring, but which solution best fits your operational model and growth plans.
 
-Whether you're managing 50 endpoints or 5,000, the principles remain constant: centralized visibility, intelligent alerting, and automated workflows that scale with your business. Check out our [pricing](/pricing) to see how proper monitoring can transform your backup operations while improving client satisfaction and reducing operational stress.
+Whether you're managing 50 endpoints or 5,000, the principles remain constant: centralized visibility, intelligent alerting, and automated workflows that scale with your business.
 
 ## FAQ
 

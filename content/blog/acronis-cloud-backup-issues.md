@@ -93,7 +93,7 @@ Managing Acronis cloud backup issues across multiple tenants requires systematic
 
 MSPs who invest in automated monitoring and standardized troubleshooting procedures spend less time firefighting backup failures and more time growing their client base. The goal isn't eliminating all backup issues—it's detecting and resolving them before clients notice service disruptions.
 
-Consider implementing dedicated backup monitoring tools that integrate with Acronis APIs and provide centralized visibility across all your tenants. The time invested in systematic monitoring pays dividends in reduced support overhead and improved client retention. For pricing information on comprehensive backup monitoring solutions, visit our [pricing page](/pricing) to explore options that scale with your MSP operations.
+Consider implementing dedicated backup monitoring tools that integrate with Acronis APIs and provide centralized visibility across all your tenants. The time invested in systematic monitoring pays dividends in reduced support overhead and improved client retention.
 
 ## FAQ
 

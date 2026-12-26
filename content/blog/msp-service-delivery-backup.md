@@ -106,7 +106,7 @@ The goal isn't just successful backups — it's reliable, predictable service de
 
 Transforming your MSP service delivery backup operations from reactive to proactive requires both technological solutions and process improvements. While the investment takes time and planning, the payoff comes in reduced emergency response, improved client satisfaction, and operational efficiency that scales with your business growth.
 
-For MSPs ready to eliminate backup blind spots and streamline their service delivery processes, solutions like ShieldPulse offer the centralized monitoring and intelligent alerting needed to transform operations. Check out our [pricing](/pricing) to see how automated backup monitoring can improve your service delivery without expanding your team.
+For MSPs ready to eliminate backup blind spots and streamline their service delivery processes, solutions like ShieldPulse offer the centralized monitoring and intelligent alerting needed to transform operations.
 
 ## FAQ
 

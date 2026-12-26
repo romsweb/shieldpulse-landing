@@ -119,8 +119,6 @@ Many MSPs find that platforms with higher per-seat costs actually reduce total c
 
 Factor in the value of enhanced reporting and monitoring capabilities. If improved visibility allows you to proactively address issues before they impact clients, the resulting reduction in emergency support calls and client satisfaction improvements can significantly impact profitability.
 
-For detailed pricing information on monitoring solutions that complement any backup platform, visit our [pricing](/pricing) page to explore options starting at $49 per month.
-
 ## Conclusion
 
 Choosing the right Axcient alternative for your MSP requires balancing client needs, operational efficiency, and long-term scalability. Whether you select Acronis Cyber Protect, Veeam, Datto, or another platform, the key to success lies in comprehensive monitoring and proactive management capabilities that extend beyond basic backup functionality.

@@ -1,16 +1,6 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { betaHref } from '@/lib/beta';
-
-const getHrefWithUtm = (baseHref: string) => {
-  if (typeof window === 'undefined') return baseHref;
-  const currentParams = new URLSearchParams(window.location.search);
-  const utmEntries = Array.from(currentParams.entries()).filter(([k]) => k.startsWith('utm_'));
-  if (utmEntries.length === 0) return baseHref;
-  const sep = baseHref.includes('?') ? '&' : '?';
-  return baseHref + sep + new URLSearchParams(utmEntries).toString();
-};
 
 export default function FinalCta() {
   return (
@@ -55,17 +45,9 @@ export default function FinalCta() {
           viewport={{ once: true }}
           transition={{ delay: 0.35, duration: 0.6 }}
         >
-          <a
-            href={getHrefWithUtm(betaHref('https://app.shieldpulse.io'))}
-            onClick={() => {
-              if (typeof window !== 'undefined' && (window as any).fbq) {
-                (window as any).fbq('track', 'Lead', { content_name: 'Trial' });
-              }
-            }}
-            className="inline-flex items-center gap-2 bg-accent-green text-bg-primary font-bold text-lg px-8 py-4 rounded-xl glow-green hover:brightness-110 transition-all"
-          >
-            Start 21-day trial &mdash; no credit card
-          </a>
+          <p className="inline-block font-mono text-base text-text-primary border border-border rounded-xl px-8 py-4">
+            New registrations are closed.
+          </p>
         </motion.div>
 
         <motion.p
@@ -89,10 +71,6 @@ export default function FinalCta() {
           transition={{ delay: 0.6, duration: 0.6 }}
         >
           Currently supports Acronis Cyber Cloud.
-          Veeam connector arriving Q3 2026.{' '}
-          <a href="#veeam-waitlist" className="text-accent-green hover:underline transition-colors">
-            join the waitlist &rarr;
-          </a>
         </motion.p>
       </div>
     </section>
